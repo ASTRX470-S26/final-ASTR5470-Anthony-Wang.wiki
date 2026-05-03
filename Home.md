@@ -37,6 +37,7 @@ where $c$ is the speed of light.
 Ensure you have Python 3.8+ installed. Install the required dependencies:
 ```bash
 pip install -r requirements.txt
+```
 
 ### Running a Simulation
 To run a simulation, pass a JSON configuration file to the main script:
